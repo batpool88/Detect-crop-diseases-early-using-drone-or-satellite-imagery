@@ -1,0 +1,1 @@
+# Detect-crop-diseases-early-using-drone-or-satellite-imagery
